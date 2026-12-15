@@ -1,0 +1,10 @@
+lead_id,first_name,last_name,email,phone,company,company_size,industry,country,source,lead_status,created_date,owner,total_score,total_activities,lifecycle_stage,assigned_team,priority,routing_reason
+L0093,Kabir,Patel,kabir.patel@bright-mobility-56.example.com,12345,Bright Mobility 56,400,Healthcare,india,Referral,Converted,2026-04-27,s.ali,18,4,Renewal,Renewals,P1,Customer contract ending within 90 days
+L0031,Chloe,Kapoor,chloe.kapoor@zen-health-58.example.com,,Zen Health 58,1200,Software,India,Paid Search,Converted,2025-07-11,s.ali,14,3,Renewal,Renewals,P1,Customer contract ending within 90 days
+L0212,Lucas,Silva,lucas.silva@apex-studio-70.example.com,12345,Apex Studio 70,12,Retail,UK,Paid Search,Converted,2026-08-30,a.rao,12,3,Renewal,Renewals,P1,Customer contract ending within 90 days
+L0174,Omar,Rossi,omar.rossi@bright-systems-74.example.com,,Bright Systems 74,80,Software,india,Website,Converted,2026-01-19,,11,4,Renewal,Renewals,P1,Customer contract ending within 90 days
+L0066,Zara,Smith,zara.smith@bright-logistics-28.example.com,12345,Bright Logistics 28,1200,Software,India,Trade Show,Converted,2025-12-09,s.ali,10,4,Renewal,Renewals,P1,Customer contract ending within 90 days
+L0138,Hana,Sharma,hana.sharma@pioneer-logistics-62.example.com,,Pioneer Logistics 62,250,Manufacturing,USA,Paid Search,Converted,2026-05-27,,10,2,Renewal,Renewals,P1,Customer contract ending within 90 days
+L0021,Aarav,Silva,aarav.silva@orbit-foods-7.example.com,12345,Orbit Foods 7,80,Healthcare,USA,Trade Show,Converted,2026-07-12,m.chen,8,3,Renewal,Renewals,P1,Customer contract ending within 90 days
+L0121,Omar,Singh,omar.singh@nova-retail-97.example.com,+91 9881202356,Nova Retail 97,3000,Retail,United States,Partner,Converted,2025-11-07,,7,3,Renewal,Renewals,P1,Customer contract ending within 90 days
+L0019,Lucas,Khan,lucas.khan@north-logistics-22.example.com,12345,North Logistics 22,150,Education,USA,Partner,Converted,2026-02-23,m.chen,4,1,Renewal,Renewals,P1,Customer contract ending within 90 days

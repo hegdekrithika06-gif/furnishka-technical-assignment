@@ -1,0 +1,19 @@
+lead_id,first_name,last_name,email,phone,company,company_size,industry,country,source,lead_status,created_date,owner,total_score,total_activities,lifecycle_stage,assigned_team,priority,routing_reason
+L0134,Hana,Patel,hana.patel@bright-works-57.example.com,,Bright Works 57,12,Manufacturing,Germany,Trade Show,Lost,2025-08-16,k.dsouza,15,5,Inactive,Re-engagement,P4,Lead status is Lost
+L0151,Dev,Nguyen,dev.nguyen@pioneer-studio-54.example.com,12345,Pioneer Studio 54,25,Retail,IN,Webinar,Disqualified,2026-05-08,,11,3,Inactive,Re-engagement,P4,Lead status is Disqualified
+L0183,Emma,Fox,emma.fox@nova-finance-35.example.com,12345,Nova Finance 35,150,Education,United States,Partner,Lost,2025-08-29,,11,3,Inactive,Re-engagement,P4,Lead status is Lost
+L0210,Emma,Brown,emma.brown@north-works-87.example.com,+91 9834064874,North Works 87,250,Manufacturing,IN,Website,Disqualified,2026-05-27,s.ali,11,3,Inactive,Re-engagement,P4,Lead status is Disqualified
+L0034,Sofia,Iyer,sofia.iyer@zen-works-68.example.com,+91 9816095815,Zen Works 68,,Financial Services,United States,Outbound,Disqualified,2026-05-30,m.chen,10,2,Inactive,Re-engagement,P4,Lead status is Disqualified
+L0110,Maya,Garcia,maya.garcia@blue-logistics-89.example.com,+91 9865938669,Blue Logistics 89,25,Retail,india,Webinar,Lost,2025-08-18,,10,2,Inactive,Re-engagement,P4,Lead status is Lost
+L0199,Isha,Fox,isha.fox@bright-studio-37.example.com,(925) 555-3514,Bright Studio 37,40,Software,US,Trade Show,Disqualified,2026-06-05,s.ali,10,2,Inactive,Re-engagement,P4,Lead status is Disqualified
+L0201,Liam,Kapoor,liam.kapoor@cedar-retail-63.example.com,+91 9890956358,Cedar Retail 63,250,Financial Services,United Kingdom,Webinar,Disqualified,2025-08-07,s.ali,10,2,Inactive,Re-engagement,P4,Lead status is Disqualified
+L0216,Nina,Brown,nina.brown@orbit-systems-82.example.com,+91 9892466364,Orbit Systems 82,1200,Financial Services,UK,Webinar,Disqualified,2026-04-07,k.dsouza,7,2,Inactive,Re-engagement,P4,Lead status is Disqualified
+L0215,Dev,Garcia,dev.garcia@zen-finance-35.example.com,12345,Zen Finance 35,25,Software,USA,Trade Show,Disqualified,2026-03-08,s.ali,6,1,Inactive,Re-engagement,P4,Lead status is Disqualified
+L0072,Hana,Fox,hana.fox@summit-works-14.example.com,,Summit Works 14,40,Retail,US,Paid Search,Lost,2026-02-18,s.ali,5,2,Inactive,Re-engagement,P4,Lead status is Lost
+L0087,Sofia,Roy,sofia.roy@north-retail-95.example.com,(245) 555-1201,North Retail 95,,Financial Services,United Kingdom,Webinar,Disqualified,2026-05-09,a.rao,4,1,Inactive,Re-engagement,P4,Lead status is Disqualified
+L0097,Liam,Müller,liam.muller@orbit-logistics-34.example.com,,Orbit Logistics 34,80,Software,India,Website,Disqualified,2026-01-23,s.ali,4,3,Inactive,Re-engagement,P4,Lead status is Disqualified
+L0099,Priya,Mehta,priya.mehta@north-logistics-51.example.com,+91 9883774469,North Logistics 51,3000,Retail,IN,Referral,Disqualified,2025-09-04,,4,1,Inactive,Re-engagement,P4,Lead status is Disqualified
+L0230,Kabir,Das,kabir.das@zen-systems-44.example.com,,Zen Systems 44,40,Software,United Kingdom,Trade Show,Disqualified,2026-07-30,a.rao,4,1,Inactive,Re-engagement,P4,Lead status is Disqualified
+L0061,Emma,Singh,emma.singh@cedar-works-49.example.com,(899) 555-9835,Cedar Works 49,400,Financial Services,IN,Webinar,Lost,2025-11-06,s.ali,3,3,Inactive,Re-engagement,P4,Lead status is Lost
+L0025,Zara,Walker,zara.walker@zen-labs-30.example.com,,Zen Labs 30,650,Retail,USA,Partner,Lost,2025-11-02,k.dsouza,2,2,Inactive,Re-engagement,P4,Lead status is Lost
+L0221,Noah,Rossi,noah.rossi@bright-mobility-42.example.com,,Bright Mobility 42,150,Retail,UAE,Webinar,Lost,2026-07-29,a.rao,1,1,Inactive,Re-engagement,P4,Lead status is Lost

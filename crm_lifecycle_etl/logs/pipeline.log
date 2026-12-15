@@ -1,0 +1,22 @@
+2026-12-15 17:31:59,358 | INFO | CRM ETL pipeline started
+2026-12-15 17:31:59,358 | INFO | Starting step: deduplicate
+2026-12-15 17:32:01,155 | INFO | Completed step: deduplicate
+2026-12-15 17:32:01,156 | INFO | Starting step: quarantine_orphans
+2026-12-15 17:32:02,491 | INFO | Completed step: quarantine_orphans
+2026-12-15 17:32:02,491 | INFO | Starting step: clean_activities
+2026-12-15 17:32:03,469 | INFO | Completed step: clean_activities
+2026-12-15 17:32:03,469 | INFO | Starting step: normalize_datasets
+2026-12-15 17:32:04,403 | INFO | Completed step: normalize_datasets
+2026-12-15 17:32:04,403 | INFO | Starting step: check_future_activities
+2026-12-15 17:32:05,350 | INFO | Completed step: check_future_activities
+2026-12-15 17:32:05,350 | INFO | Starting step: lead_scoring
+2026-12-15 17:32:06,223 | INFO | Completed step: lead_scoring
+2026-12-15 17:32:06,223 | INFO | Starting step: lifecycle_routing
+2026-12-15 17:32:07,126 | INFO | Completed step: lifecycle_routing
+2026-12-15 17:32:07,126 | INFO | Starting step: validate_routing
+2026-12-15 17:32:07,971 | INFO | Completed step: validate_routing
+2026-12-15 17:32:07,971 | INFO | Starting step: load_warehouse
+2026-12-15 17:32:08,919 | INFO | Completed step: load_warehouse
+2026-12-15 17:32:08,919 | INFO | Starting step: run_analytics
+2026-12-15 17:32:09,047 | INFO | Completed step: run_analytics
+2026-12-15 17:32:09,047 | INFO | CRM ETL pipeline completed successfully

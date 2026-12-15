@@ -1,0 +1,10 @@
+activity_id,lead_id,activity_type,activity_date,source_table,record_id,reason,order_id,order_date,amount,contract_end_date,ticket_id,opened_date,status,severity
+A00948,L7771,web_visit,2026-10-23,activities,A00948,Unknown lead_id: L7771,,,,,,,,
+A00949,L7772,web_visit,2026-11-11,activities,A00949,Unknown lead_id: L7772,,,,,,,,
+A00950,L7773,web_visit,2026-10-30,activities,A00950,Unknown lead_id: L7773,,,,,,,,
+A00951,L7774,web_visit,2026-10-22,activities,A00951,Unknown lead_id: L7774,,,,,,,,
+A00952,L7775,web_visit,2026-11-01,activities,A00952,Unknown lead_id: L7775,,,,,,,,
+A00953,L7776,web_visit,2026-10-23,activities,A00953,Unknown lead_id: L7776,,,,,,,,
+,L7771,,,orders,O00067,Unknown lead_id: L7771,O00067,2026-09-28,9000,2027-09-12,,,,
+,L7772,,,orders,O00068,Unknown lead_id: L7772,O00068,2026-10-12,"$9,000",2027-09-12,,,,
+,L7773,,,tickets,T00082,Unknown lead_id: L7773,,,,,T00082,2026-11-12,Open,High

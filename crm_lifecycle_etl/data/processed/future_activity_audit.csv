@@ -1,0 +1,5 @@
+activity_id,lead_id,activity_type,activity_date,reason
+A00954,L0189,demo_request,2026-12-23,Activity date is after the reference date 2026-11-16
+A00955,L0072,demo_request,2026-12-01,Activity date is after the reference date 2026-11-16
+A00956,L0166,demo_request,2026-12-18,Activity date is after the reference date 2026-11-16
+A00957,L0023,demo_request,2026-11-26,Activity date is after the reference date 2026-11-16
